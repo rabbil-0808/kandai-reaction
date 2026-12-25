@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>КАНДАЙ РЕАКЦИЯ БОЛГОН?</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient"></div>
+<header class="topbar"><div class="brand">KR<span>?</span></div><button id="adminOpen" class="admin-open">⚙ Администратор</button></header>
+<main id="home" class="home">
+  <div class="eyebrow">ИНТЕРАКТИВНАЯ ИГРА</div>
+  <h1 id="mainTitle">КАНДАЙ РЕАКЦИЯ БОЛГОН?</h1>
+  <p class="subtitle">ТАНДА НОМЕРДИ ЖАНА КӨРҮҮНҮ БАШТА</p>
+  <section id="numberGrid" class="number-grid" aria-label="Выбор видео"></section>
+  <div class="footer-note">ВЫБЕРИ НОМЕР • СМОТРИ • УГАДАЙ РЕАКЦИЮ</div>
+</main>
+<section id="player" class="player hidden">
+  <button id="backBtn" class="back-btn">← НАЗАД</button>
+  <div class="player-label" id="playerLabel">ВИДЕО № 1</div>
+  <video id="videoPlayer" controls playsinline></video>
+  <div id="emptyVideo" class="empty-video hidden"><div class="empty-icon">▶</div><h2>ВИДЕО ЕЩЁ НЕ ДОБАВЛЕНО</h2><p>Попроси администратора загрузить ролик для этого номера.</p></div>
+</section>
+<div id="adminModal" class="modal hidden"><div class="modal-card"><div class="modal-head"><div><div class="eyebrow">УПРАВЛЕНИЕ ИГРОЙ</div><h2>Панель администратора</h2></div><button id="adminClose" class="icon-btn">✕</button></div>
+  <div id="loginBox"><p class="muted">Введите пароль администратора.</p><input id="adminPassword" type="password" placeholder="Пароль" autocomplete="current-password"><button id="loginBtn" class="primary">Войти</button><p id="loginError" class="error"></p><p class="hint">Стандартный пароль: <b>1234</b></p></div>
+  <div id="adminPanel" class="hidden">
+    <label class="field-label">Заголовок главного экрана</label><input id="titleInput" maxlength="70" placeholder="КАНДАЙ РЕАКЦИЯ БОЛГОН?">
+    <label class="field-label">Фоновая картинка (необязательно)</label><input id="backgroundInput" type="file" accept="image/*">
+    <div class="admin-divider"></div><h3>Видео для кнопок</h3><p class="muted small">Загрузи отдельный ролик для каждого номера. Поддерживаются MP4 и WebM.</p>
+    <div id="videoSettings" class="video-settings"></div>
+    <div class="admin-actions"><button id="saveBtn" class="primary">Сохранить изменения</button><button id="logoutBtn" class="secondary">Выйти</button></div><p id="saveStatus" class="status"></p>
+  </div>
+</div></div>
+<script src="app.js"></script>
+</body></html>
